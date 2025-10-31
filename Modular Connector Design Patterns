@@ -1,0 +1,14 @@
+# Modular Connector Design Patterns
+
+This document outlines reusable design patterns for building REST API connectors:
+
+- Separation of concerns: auth, pagination, field mapping
+- Config-driven architecture using YAML or JSON
+- Retry and fallback logic for resilience
+- Diagnostic overlays for debugging
+
+Ideal for onboarding new APIs with minimal code duplication.
+
+Tags: connector, modular_design, config
+Source: github_connector
+Language: en
